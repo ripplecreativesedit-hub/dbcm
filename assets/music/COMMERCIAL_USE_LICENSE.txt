@@ -1,0 +1,7 @@
+COMMERCIAL USE & ROYALTY-FREE DECLARATION
+==========================================
+The audio tracks in this directory are procedurally generated on this machine
+via FFmpeg mathematical audio wave synthesis (sine oscillators, lowpass, flanger).
+They contain ZERO third-party samples, recordings, or copyrighted audio.
+License: Creative Commons Zero (CC0) / Public Domain.
+100% Safe for YouTube Shorts and Instagram Reels commercial monetization.
